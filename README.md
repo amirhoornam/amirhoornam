@@ -13,7 +13,9 @@ and whenever a task repeats, I automate it with **PowerShell**.
 Small, practical PowerShell tools for everyday admin work –
 written in my spare time, generic and free to use.
 
-*First scripts are on their way.*
+| Project | Description |
+|---|---|
+| [SystemHealthReport](https://github.com/amirhoornam/SystemHealthReport) | Disk space and uptime check for Windows computers with an HTML report |
 
 ### 🌐 Connect
 [LinkedIn](https://www.linkedin.com/in/amir-hoornam)
