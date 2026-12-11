@@ -15,7 +15,7 @@ written in my spare time, generic and free to use.
 
 | Project | Description |
 |---|---|
-| [SystemHealthReport](https://github.com/amirhoornam/SystemHealthReport) | Disk space and uptime check for Windows computers with an HTML report |
+| [SystemHealthReport](https://github.com/ictwelt/SystemHealthReport) | Disk space and uptime check for Windows computers with an HTML report |
 
 ### 🌐 Connect
 [LinkedIn](https://www.linkedin.com/in/amir-hoornam)
